@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — Painel MTA Pro</title>
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/desktop.css" media="(min-width: 900px)">
+  <link rel="stylesheet" href="/assets/css/mobile.css" media="(max-width: 899px)">
+</head>
+<body class="dash-body">
+  <header class="dash-top">
+    <a class="brand" href="/"><span class="brand-mark">M</span><span>Painel <strong>MTA Pro</strong></span></a>
+    <div class="dash-user">
+      <span id="userLabel">Carregando…</span>
+      <button class="btn btn-ghost" id="logoutButton" type="button">Sair</button>
+    </div>
+  </header>
+
+  <main class="dash-main">
+    <section class="dash-hero">
+      <span class="eyebrow">Dashboard</span>
+      <h1 id="welcomeTitle">Olá.</h1>
+      <p>Seu login já está registrado no Neon. As próximas camadas entram aqui: servidor ao vivo, jogadores, administradores e ações.</p>
+      <p class="status-pill" id="apiStatus">Verificando API…</p>
+    </section>
+
+    <section class="dash-grid">
+      <article><small>Servidor</small><strong>Em breve</strong><p>Status e jogadores vindos da ponte Lua.</p></article>
+      <article><small>Administradores</small><strong>Em breve</strong><p>Convites, cargos e permissões da equipe.</p></article>
+      <article><small>Ações</small><strong>Em breve</strong><p>Anúncios e moderação com lista branca.</p></article>
+      <article><small>Auditoria</small><strong>Em breve</strong><p>Histórico de tudo que a equipe fizer.</p></article>
+    </section>
+  </main>
+
+  <script src="/assets/js/api.js" defer></script>
+  <script src="/assets/js/dashboard.js" defer></script>
+</body>
+</html>

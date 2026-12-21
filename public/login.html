@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar — Painel MTA Pro</title>
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/auth.css">
+  <link rel="stylesheet" href="/assets/css/desktop.css" media="(min-width: 900px)">
+  <link rel="stylesheet" href="/assets/css/mobile.css" media="(max-width: 899px)">
+</head>
+<body class="auth-body">
+  <main class="auth-shell">
+    <section class="auth-visual" aria-hidden="true">
+      <span class="eyebrow">Área dos administradores</span>
+      <h1>Bem-vindo de volta a Los Santos.</h1>
+      <p>Entre com seu usuário para acompanhar o servidor e agir de qualquer lugar.</p>
+      <div class="auth-cards">
+        <div><small>Jogadores</small><strong>ao vivo</strong></div>
+        <div><small>Permissões</small><strong>por cargo</strong></div>
+        <div><small>Auditoria</small><strong>completa</strong></div>
+      </div>
+    </section>
+
+    <section class="auth-card">
+      <a class="brand" href="/"><span class="brand-mark">M</span><span>Painel <strong>MTA Pro</strong></span></a>
+      <h2>Entrar</h2>
+      <p class="muted">Use o login cadastrado pelo dono do servidor.</p>
+
+      <form id="loginForm" autocomplete="on">
+        <label>
+          Usuário
+          <input name="username" autocomplete="username" required maxlength="32" placeholder="seu.usuario">
+        </label>
+        <label>
+          Senha
+          <input name="password" type="password" autocomplete="current-password" required maxlength="128" placeholder="Sua senha">
+        </label>
+        <p class="form-error" id="loginError" role="alert" hidden></p>
+        <button class="btn btn-primary btn-large btn-block" type="submit">Entrar no painel</button>
+      </form>
+
+      <p class="auth-foot">Primeiro acesso do dono? <a href="/setup.html">Criar o primeiro login</a></p>
+      <p class="auth-foot"><a href="/">← Voltar para a apresentação</a></p>
+    </section>
+  </main>
+  <script src="/assets/js/api.js" defer></script>
+  <script src="/assets/js/login.js" defer></script>
+</body>
+</html>

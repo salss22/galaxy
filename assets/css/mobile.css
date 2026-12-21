@@ -1,0 +1,19 @@
+/* Camada telefone */
+.nav { display: none; }
+.topbar { padding: 14px 16px; }
+.top-actions .btn-ghost { display: none; }
+.top-actions .btn { padding: 10px 14px; }
+.hero { padding-top: 42px; }
+.hero-actions .btn { flex: 1 1 160px; }
+.hero-stage { min-height: 560px; }
+.phone { width: min(300px, 78vw); }
+.float-card { width: 168px; padding: 13px; }
+.float-card strong { font-size: 20px; }
+.card-players { left: -4px; top: 64px; }
+.card-action { right: -4px; top: 250px; }
+.card-shield { left: 0; bottom: 18px; }
+.feature-grid, .security-grid, .dash-grid { grid-template-columns: 1fr; }
+.auth-visual { display: none; }
+.auth-shell { padding: 18px; }
+.dash-user span { display: none; }
+.footer { flex-direction: column; }
