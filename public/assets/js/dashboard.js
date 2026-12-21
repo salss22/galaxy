@@ -12,9 +12,9 @@ window.PanelApi.request('/api/auth/me')
 fetch('/api/health')
   .then((response) => response.json())
   .then((data) => {
-    apiStatus.textContent = data.databaseConfigured
-      ? 'API online · Neon configurado'
-      : 'API online · Neon ainda não configurado na Vercel';
+    apiStatus.textContent = data.databaseConnected
+      ? 'API online · Neon conectado'
+      : 'API online · Neon ainda não conectado (confira DATABASE_URL na Vercel)';
   })
   .catch(() => { apiStatus.textContent = 'API não respondeu neste ambiente.'; });
 
